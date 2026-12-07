@@ -1,4 +1,4 @@
-kkkk# Rslearn
+# Rslearn
 
 Uma biblioteca de machine learning amigável para iniciantes, que automatiza pré-processamento, treinamento e avaliação.
 
