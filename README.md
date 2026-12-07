@@ -1,4 +1,4 @@
-# Rslearn
+kkkk# Rslearn
 
 Uma biblioteca de machine learning amigável para iniciantes, que automatiza pré-processamento, treinamento e avaliação.
 
@@ -50,28 +50,28 @@ Uma biblioteca de machine learning amigável para iniciantes, que automatiza pr�
 - Mais detalhes de parâmetros em `Pipeline` e `linear_model`: veja o [CHANGELOG](#) e o [README](#) de cada módulo
 - Consulte as *docstrings* de cada classe para informações completas sobre parâmetros
 
-### 🐛 Correções
+###  Correções
 
 - Verificação de *shape* incorreta em `linear_model`
 - Comportamento incorreto do `AutoScaler`
 
-### 🔄 Alterações
+###  Alterações
 
 - Licença alterada de MIT para **GNU GPL v3**
 - Método `analysis()` renomeado para `evaluate()` no `Pipeline`
 
-### 🗂️ Novos arquivos e pastas
+###  Novos arquivos e pastas
 
 | Tipo   | Caminho                     |
 |--------|------------------------------|
 | Pasta  | `Pipeline/`                  |
 | Arquivo | `Pipeline/_pipeline.py`     |
 
-🔗 [Baixar versão específica do módulo](#) · [Histórico de downloads](#)
+ [Baixar versão específica do módulo](#) · [Histórico de downloads](#)
 
 ---
 
-## 📊 Modelos lineares
+##  Modelos lineares
 
 - Regressão Linear (simples e múltipla)
 - Regressão Logística (binária e multiclasse)
@@ -79,7 +79,7 @@ Uma biblioteca de machine learning amigável para iniciantes, que automatiza pr�
 - Lasso Regression (regularização L1)
 - Elastic Net (L1 + L2)
 
-## 📏 Métricas
+##  Métricas
 
 - Erro Quadrático Médio (MSE)
 - Erro Absoluto Médio (MAE)
@@ -87,24 +87,24 @@ Uma biblioteca de machine learning amigável para iniciantes, que automatiza pr�
 - R² Score
 - Acurácia (classificação)
 
-> ✔️ Suporta tarefas de saída única e múltiplas saídas.
+>  Suporta tarefas de saída única e múltiplas saídas.
 
-## 🔧 Pré-processamento
+##  Pré-processamento
 
 - `StandardScaler`
 - `MinMaxScaler`
 
-## 🧪 Seleção de modelo
-
+##  Seleção de modelo
+ 
 - `train_test_split`, com suporte a `stratify` para amostragem balanceada
 
 ---
 
-## ⚙️ Detalhes de otimização
+##  Detalhes de otimização
 
 Todos os modelos do rslearn são implementados usando **Gradient Descent**.
 
-> ⚠️ **Importante:** o escalonamento de features é altamente recomendado para uma convergência estável e mais rápida. Use `StandardScaler` (recomendado) ou `MinMaxScaler`.
+>  **Importante:** o escalonamento de features é altamente recomendado para uma convergência estável e mais rápida. Use `StandardScaler` (recomendado) ou `MinMaxScaler`.
 
 ### 🤖 Escalonamento automático
 
@@ -118,7 +118,7 @@ Isso aplica o `StandardScaler` internamente e ajuda a evitar instabilidade numé
 
 ---
 
-## 📁 Estrutura do projeto
+##  Estrutura do projeto
 
 ```
 rslearn/
@@ -146,7 +146,7 @@ rslearn/
 
 ---
 
-## 🛠️ Instalação
+##  Instalação
 
 **Instalar a versão estável mais recente:**
 
@@ -162,11 +162,11 @@ cd rslearn
 pip install -r requirements.txt
 ```
 
-🔗 [Baixar uma versão específica da biblioteca](#)
+ [Baixar uma versão específica da biblioteca](#)
 
 ---
 
-## 📌 Exemplo rápido
+##  Exemplo rápido
 
 ```python
 from rslearn.linear_model import LinearRegression
@@ -187,7 +187,7 @@ print(model.predict([[40]]))
 
 ---
 
-## 📚 Documentação
+##  Documentação
 
 Cada pasta do projeto inclui seu próprio `README.md`, cobrindo:
 
@@ -198,7 +198,7 @@ Cada pasta do projeto inclui seu próprio `README.md`, cobrindo:
 
 ---
 
-## 🎯 Objetivos do projeto
+##  Objetivos do projeto
 
 - Entender algoritmos de ML do zero
 - Construir uma API no estilo scikit-learn
@@ -208,10 +208,10 @@ Cada pasta do projeto inclui seu próprio `README.md`, cobrindo:
 
 ---
 
-## 🧑‍💻 Autor
+##  Autor
 
 Rustam Singh Bhadouriya · Guilherme Augusto · Will
 
-## 📜 Licença
+##  Licença
 
 Este projeto está licenciado sob a **GNU GPL v3**.
