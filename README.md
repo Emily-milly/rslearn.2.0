@@ -1,4 +1,4 @@
-# 🚀 rslearn
+# Rslearn
 
 Uma biblioteca de machine learning amigável para iniciantes, que automatiza pré-processamento, treinamento e avaliação.
 
@@ -9,7 +9,7 @@ Uma biblioteca de machine learning amigável para iniciantes, que automatiza pr�
 
 ---
 
-## 📑 Índice
+## Índice
 
 - [Por que rslearn?](#-por-que-rslearn)
 - [Novidades da versão](#-novidades-da-versão)
@@ -28,22 +28,22 @@ Uma biblioteca de machine learning amigável para iniciantes, que automatiza pr�
 
 ---
 
-## ✨ Por que rslearn?
+## Por que rslearn?
 
-- ⚡ **Configuração mínima** — sem setup complexo
-- 🤖 **Pipeline automático** (escalonamento, divisão, avaliação)
-- 📊 **Métricas integradas** para regressão e classificação
-- 🧠 **Pensado para iniciantes** aprenderem conceitos de ML na prática
-- 🧩 **API limpa e simples**, inspirada no scikit-learn
+-  **Configuração mínima** — sem setup complexo
+-  **Pipeline automático** (escalonamento, divisão, avaliação)
+-  **Métricas integradas** para regressão e classificação
+-  **Pensado para iniciantes** aprenderem conceitos de ML na prática
+-  **API limpa e simples**, inspirada no scikit-learn
 
 ---
 
-## 🆕 Novidades da versão
+##  Novidades da versão
 
 **Versão atual:** `1.0.7` (anterior: `1.0.6`)
 **Data de lançamento:** 03/05/2026
 
-### 🚀 Features
+### Features
 
 - Novo módulo **`Pipeline`**, com método de análise embutido e suporte a classes de regularização
 - Suporte ao método `evaluate()` em todas as classes de modelo
